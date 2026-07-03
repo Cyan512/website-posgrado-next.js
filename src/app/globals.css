@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap');
+
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: 'Merriweather', Georgia, serif;
+  --font-serif: 'Merriweather', Georgia, serif;
+  --font-mono: ui-monospace, monospace;
+
+  --color-primario-50: #FBE9EF;
+  --color-primario-100: #F5C9D6;
+  --color-primario-200: #E89AB0;
+  --color-primario-300: #D86A8A;
+  --color-primario-400: #BC3F66;
+  --color-primario-500: #951B40;
+  --color-primario-600: #7E1635;
+  --color-primario-700: #641029;
+  --color-primario-800: #4A0B1E;
+  --color-primario-900: #300714;
+
+  --color-secundario-50: #FEF3E4;
+  --color-secundario-100: #FCE2BA;
+  --color-secundario-200: #F8C683;
+  --color-secundario-300: #F4A84C;
+  --color-secundario-400: #F2A33B;
+  --color-secundario-500: #F48E1E;
+  --color-secundario-600: #C77113;
+  --color-secundario-700: #9A560D;
+  --color-secundario-800: #6D3B08;
+  --color-secundario-900: #3F2204;
+}
+
+@layer base {
+  body {
+    font-family: 'Merriweather', Georgia, serif;
+    @apply text-neutral-800 bg-white antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Merriweather', Georgia, serif;
+  }
+}
